@@ -2348,7 +2348,7 @@
     "name": "橘子不是唯一的水果",
     "author": "珍妮特·温特森",
     "nation": "〔英〕",
-    "category": "散文集",
+    "category": "爱情",
     "pages": "312",
     "words": "",
     "publisher": "北京联合出版公司",
@@ -2359,6 +2359,38 @@
     "state": "读过",
     "comment": "",
     "imageURL": "0143.webp"
+  },{
+    "id": "0144",
+    "name": "倾城之恋",
+    "author": "张爱玲",
+    "nation": "〔中〕",
+    "category": "短篇小说集",
+    "pages": "328",
+    "words": "",
+    "publisher": "北京十月文艺出版社",
+    "ISBN": "978-7-5302-1862-4",
+    "media": "纸质书",
+    "date": "2024-09-29",
+    "rating": "6",
+    "state": "读过",
+    "comment": "",
+    "imageURL": "0144.webp"
+  },{
+    "id": "0145",
+    "name": "红玫瑰与白玫瑰",
+    "author": "张爱玲",
+    "nation": "〔中〕",
+    "category": "短篇小说集",
+    "pages": "290",
+    "words": "",
+    "publisher": "北京十月文艺出版社",
+    "ISBN": "978-7-5302-1861-7",
+    "media": "纸质书",
+    "date": "2024-09-20",
+    "rating": "6",
+    "state": "读过",
+    "comment": "",
+    "imageURL": "0145.webp"
   },
 
 
