@@ -5,7 +5,7 @@
     "main": "index.js",
     "scripts": {
         "test": "echo \"Error: no test specified\" \u0026\u0026 exit 1",
-        "convert:covers": "node scripts/convert-covers.js",
+        "convert": "node scripts/convert-covers.js",
         "build": "node scripts/build.js",
         "build:hexo": "node scripts/build.js --hexo"
     },
